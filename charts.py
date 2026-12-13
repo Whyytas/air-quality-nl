@@ -225,6 +225,12 @@ def pollutants(city, years):
 
 
 # ---------------------------------------------------------------- weather
+def spearman(x, y):
+    """Spearman rank correlation without scipy: Pearson correlation of the ranks."""
+    xy = pd.concat([x, y], axis=1).dropna()
+    return xy.iloc[:, 0].rank().corr(xy.iloc[:, 1].rank())
+
+
 def weather(city, years, wlabel):
     w = WEATHER[wlabel]
     d = subset(city, years).dropna(subset=["API", w])
@@ -241,7 +247,7 @@ def weather(city, years, wlabel):
     style(f1, 380, True, f"API vs {wlabel.split(' (')[0].lower()} · {city}")
     f1.update_xaxes(title=wlabel)
     f1.update_yaxes(title="API")
-    corr = pd.Series({k: d.API.corr(d[v], method="spearman") for k, v in WEATHER.items()}).sort_values()
+    corr = pd.Series({k: spearman(d.API, d[v]) for k, v in WEATHER.items()}).sort_values()
     f2 = go.Figure(go.Bar(x=corr.values, y=corr.index, orientation="h",
                           marker=dict(color=corr.values, colorscale=DIV, cmin=-0.6, cmax=0.6),
                           text=[f"{v:+.2f}" for v in corr.values], textposition="outside",
