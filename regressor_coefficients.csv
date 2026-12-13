@@ -1,0 +1,45 @@
+regressor,coef,City
+temperature,0.5441,Amsterdam
+humidity,-0.0507,Amsterdam
+pressure,0.2156,Amsterdam
+wind_speed,-2.5286,Amsterdam
+temperature,0.1537,Breda
+humidity,-0.0174,Breda
+pressure,0.3115,Breda
+wind_speed,-2.9629,Breda
+temperature,0.2781,Dordrecht
+humidity,-0.0869,Dordrecht
+pressure,0.177,Dordrecht
+wind_speed,-2.1032,Dordrecht
+temperature,-0.2661,Eindhoven
+humidity,-0.1286,Eindhoven
+pressure,0.3877,Eindhoven
+wind_speed,-4.0654,Eindhoven
+temperature,0.2407,Groningen
+humidity,-0.0539,Groningen
+pressure,0.1572,Groningen
+wind_speed,-2.0055,Groningen
+temperature,0.7878,Haarlem
+humidity,-0.0228,Haarlem
+pressure,0.268,Haarlem
+wind_speed,-1.2304,Haarlem
+temperature,-0.3599,Maastricht
+humidity,-0.0608,Maastricht
+pressure,0.4381,Maastricht
+wind_speed,-3.2765,Maastricht
+temperature,-0.1191,Nijmegen
+humidity,-0.1285,Nijmegen
+pressure,0.1142,Nijmegen
+wind_speed,-3.0298,Nijmegen
+temperature,0.5744,Rotterdam
+humidity,0.0846,Rotterdam
+pressure,0.2576,Rotterdam
+wind_speed,-2.7934,Rotterdam
+temperature,0.5904,The Hague
+humidity,0.0365,The Hague
+pressure,0.232,The Hague
+wind_speed,-2.1866,The Hague
+temperature,-0.0214,Utrecht
+humidity,-0.1379,Utrecht
+pressure,0.2365,Utrecht
+wind_speed,-2.795,Utrecht
